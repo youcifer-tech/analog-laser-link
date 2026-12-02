@@ -1,4 +1,4 @@
-# analog-laser-link
+# Analog-laser-link
 
 Pure analog free-space optical (FSO) transceiver. Transmits continuous analog signals over a 650 nm laser beam with **zero ADC/DAC conversion**, zero microcontrollers in the signal path, and virtually zero latency.
 
