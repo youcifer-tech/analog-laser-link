@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 820" width="1600" height="820" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Free-Space Optical Acoustic Wave Transmission System — Schematic</title>
+<style>
+.w{stroke:#14397a;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.b{stroke:#222;stroke-width:2;fill:none;stroke-linejoin:round}
+.c{stroke:#222;stroke-width:2;fill:#fff;stroke-linejoin:round}
+.k{stroke:#222;stroke-width:2;fill:#eef3fa}
+.j{fill:#14397a}
+.box{fill:none;stroke:#9aa5b1;stroke-width:1;stroke-dasharray:6 4}
+.ln{stroke:#c5ccd6;stroke-width:.8}
+text{font-family:Arial,Helvetica,sans-serif;fill:#222;font-size:11px}
+.r{font-weight:700;fill:#8a1c1c;font-size:12px}
+.h{font-weight:700;font-size:13px;fill:#14397a}
+.s{font-size:10px;fill:#555}
+.m{text-anchor:middle}
+.e{text-anchor:end}
+.rd{fill:#d00000;font-size:10px}
+</style>
+<defs>
+<marker id="arr" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#d00000"/></marker>
+<g id="res"><path class="w" d="M0 0V15M0 45V60"/><rect class="c" x="-7" y="15" width="14" height="30"/></g>
+<g id="cap"><path class="w" d="M0 0V26M0 35V60"/><path class="b" d="M-12 26H12M-12 40Q0 30 12 40M-20 16h8M-16 12v8"/></g>
+<g id="npn"><circle class="c" cx="40" cy="30" r="30"/><path class="w" d="M0 30H30M55 0V8L30 22M30 38L55 52V60"/><path class="b" stroke-width="4" d="M30 12V48"/><path d="M51 49.7L41.4 48.4L44.8 42.2Z" fill="#222"/></g>
+<g id="ld"><path class="w" d="M0 0V20M0 40V60"/><path class="c" d="M-12 20H12L0 40Z"/><path class="b" d="M-12 40H12"/><path d="M16 28H34M16 36H34" stroke="#d00000" stroke-width="1.5" marker-end="url(#arr)"/></g>
+<g id="pv"><path class="w" d="M0 0V20M0 40V60"/><path class="c" d="M-12 40H12L0 20Z"/><path class="b" d="M-12 20H12"/><text x="14" y="14" class="r">+</text><text x="14" y="58" class="r">−</text></g>
+<g id="gnd"><path class="w" d="M0 0V8"/><path class="b" d="M-12 8H12M-8 13H8M-4 18H4"/></g>
+</defs>
+
+<rect width="1600" height="820" fill="#fff"/>
+<rect x="15" y="15" width="1570" height="790" fill="none" stroke="#222" stroke-width="2.5"/>
+<rect x="25" y="25" width="1550" height="770" fill="none" stroke="#222" stroke-width=".8"/>
+
+<!-- ================= SECTION A : TRANSMITTER ================= -->
+<rect class="box" x="40" y="40" width="705" height="475"/>
+<text class="h" x="55" y="66">A · TRANSMITTER — Breadboard #1 (optical modulator)</text>
+<text class="s" x="55" y="81">Class-A linear intensity modulation of a 650 nm laser diode</text>
+
+<path class="w" d="M340 140H500M380 140V200M380 260V360H445M500 140V170M500 230V240M500 300V330M500 390V450M160 450H500M130 345H190M130 375H190M190 345V375M190 360H320M130 415H160V450"/>
+<path class="b" stroke-width="3" d="M340 131V149"/>
+<text class="r" x="340" y="124">+5 V TX</text><text class="s" x="392" y="124">power bank / 4×AA</text>
+
+<use xlink:href="#res" x="380" y="200"/>
+<use xlink:href="#cap" transform="translate(380 360) rotate(90)"/>
+<use xlink:href="#npn" x="445" y="330"/>
+<use xlink:href="#ld" x="500" y="170"/>
+<use xlink:href="#res" x="500" y="240"/>
+<use xlink:href="#gnd" x="330" y="450"/>
+<circle class="j" cx="380" cy="140" r="3.5"/><circle class="j" cx="380" cy="360" r="3.5"/><circle class="j" cx="190" cy="360" r="3.5"/><circle class="j" cx="330" cy="450" r="3.5"/>
+
+<rect class="k" x="60" y="325" width="70" height="120"/>
+<text class="r" x="60" y="318">J1</text><text class="s" x="80" y="318">3.5 mm TRS · audio in</text>
+<text class="e s" x="124" y="349">TIP</text><text class="e s" x="124" y="379">RING</text><text class="e s" x="124" y="419">SLEEVE</text>
+<text class="s" x="60" y="462">from phone / laptop AUX</text>
+<text class="s" x="198" y="352">TIP + RING</text>
+
+<text class="r" x="394" y="224">R1</text><text x="394" y="238">10 kΩ</text><text class="s" x="394" y="251">base bias</text>
+<text class="r m" x="350" y="388">C1</text><text class="m" x="350" y="401">10 µF / 25 V</text>
+<text class="r" x="516" y="225">LD1</text><text x="516" y="239">650 nm · ≤ 5 mW · 5 V</text>
+<text class="r" x="514" y="272">R2</text><text x="514" y="285">100 Ω</text><text class="s" x="514" y="298">current limit</text>
+<text class="r" x="548" y="345">Q1</text><text x="548" y="358">2N2222A / BC547</text><text class="s" x="548" y="371">Class-A linear modulator</text>
+<text class="s m" x="330" y="500">TX GND RAIL</text>
+
+<!-- ================= OPTICAL LINK ================= -->
+<path d="M545 202H842" stroke="#d00000" stroke-width="2" stroke-dasharray="9 5" fill="none" marker-end="url(#arr)"/>
+<text class="rd m" x="660" y="176" font-weight="700">OPTICAL LINK</text>
+<text class="rd m" x="660" y="189">650 nm · 0.5 – 5 m free space</text>
+
+<!-- ================= SECTION B : RECEIVER ================= -->
+<rect class="box" x="760" y="40" width="800" height="475"/>
+<text class="h" x="775" y="66">B · RECEIVER — Breadboard #2 (audio + Arduino DAQ)</text>
+<text class="s" x="775" y="81">Photovoltaic detection with two AC-coupled output branches</text>
+
+<path class="w" d="M860 230V470M860 170H950M910 170V360H1000M1010 170H1230M1230 230H1200V247M1060 360H1280M1110 420V470M1110 300V285H1260V320H1280M1280 400H1240V470M860 470H1240"/>
+<use xlink:href="#pv" x="860" y="170"/>
+<use xlink:href="#cap" transform="translate(950 170) rotate(-90)"/>
+<use xlink:href="#cap" transform="translate(1060 360) rotate(90)"/>
+<use xlink:href="#res" x="1110" y="300"/>
+<use xlink:href="#res" x="1110" y="360"/>
+<use xlink:href="#gnd" x="1200" y="247"/>
+<use xlink:href="#gnd" x="1175" y="470"/>
+<circle class="j" cx="910" cy="170" r="3.5"/><circle class="j" cx="1110" cy="360" r="3.5"/><circle class="j" cx="1110" cy="470" r="3.5"/><circle class="j" cx="1175" cy="470" r="3.5"/>
+
+<text class="r e" x="848" y="248">PV1</text><text class="e" x="848" y="261">Solar cell 5 V</text><text class="s e" x="848" y="274">~50 × 50 mm</text>
+<text class="s" x="866" y="162" font-weight="700">SOLAR+</text>
+
+<text class="h" x="925" y="126">BRANCH A — AUDIO OUTPUT</text><text class="s" x="925" y="139">DC-blocked feed to powered AUX speaker</text>
+<text class="r m" x="980" y="196">C2</text><text class="m" x="980" y="209">10 µF / 25 V</text>
+<rect class="k" x="1230" y="140" width="80" height="105"/>
+<path class="w" d="M1230 200H1218"/><text class="s e" x="1214" y="204">NC</text>
+<text class="r" x="1230" y="132">J2</text><text class="s" x="1250" y="132">3.5 mm TRS · out</text>
+<text class="s" x="1238" y="174">TIP</text><text class="s" x="1238" y="204">RING</text><text class="s" x="1238" y="234">SLEEVE</text>
+<text class="s" x="1320" y="170">to powered</text><text class="s" x="1320" y="182">AUX speaker</text>
+
+<text class="h" x="925" y="296">BRANCH B — ARDUINO DAQ</text><text class="s" x="925" y="309">2.5 V bias · AC-coupled ADC input</text>
+<text class="r m" x="1030" y="385">C3</text><text class="m" x="1030" y="398">10 µF / 25 V</text>
+<text class="r" x="1124" y="324">R3</text><text x="1124" y="337">10 kΩ</text>
+<text class="s" x="1130" y="354">SIG ≈ 2.5 V DC + AC</text>
+<text class="r" x="1124" y="386">R4</text><text x="1124" y="399">10 kΩ</text>
+<text class="s" x="1130" y="279">+5 V (Arduino)</text>
+
+<text class="r" x="1280" y="292">U1</text><text class="s" x="1300" y="292">ARDUINO UNO R3</text>
+<rect class="k" x="1280" y="300" width="200" height="140"/>
+<text x="1292" y="324">5V</text><text x="1292" y="364">A0 (ADC)</text><text x="1292" y="404">GND</text>
+<text class="s m" x="1380" y="422">ATmega328P · 10-bit ADC</text><text class="s m" x="1380" y="434">USB-B → laptop (serial stream)</text>
+<text class="s m" x="1175" y="500">RX GND RAIL</text>
+
+<!-- ================= COMPONENT SCHEDULE ================= -->
+<rect x="40" y="525" width="820" height="250" fill="none" stroke="#222" stroke-width="1.5"/>
+<rect x="40" y="525" width="820" height="26" fill="#14397a"/>
+<text x="55" y="543" style="fill:#fff;font-weight:700">REF</text><text x="113" y="543" style="fill:#fff;font-weight:700">COMPONENT</text><text x="333" y="543" style="fill:#fff;font-weight:700">VALUE / RATING</text><text x="558" y="543" style="fill:#fff;font-weight:700">FUNCTION</text>
+<path class="ln" d="M105 551V775M325 551V775M550 551V775M40 572H860M40 590H860M40 608H860M40 626H860M40 644H860M40 662H860M40 680H860M40 698H860M40 716H860M40 734H860M40 752H860"/>
+<text y="567"><tspan class="r" x="55">LD1</tspan><tspan x="113">Red dot laser module</tspan><tspan x="333">650 nm, ≤ 5 mW, 5 V DC</tspan><tspan x="558">Optical carrier emitter</tspan></text>
+<text y="585"><tspan class="r" x="55">Q1</tspan><tspan x="113">NPN transistor, TO-92</tspan><tspan x="333">2N2222A / BC547</tspan><tspan x="558">Class-A linear modulator</tspan></text>
+<text y="603"><tspan class="r" x="55">R1</tspan><tspan x="113">Resistor</tspan><tspan x="333">10 kΩ, ¼ W, ±5 %</tspan><tspan x="558">Q1 base bias</tspan></text>
+<text y="621"><tspan class="r" x="55">R2</tspan><tspan x="113">Resistor</tspan><tspan x="333">100 Ω, ¼ W, ±5 %</tspan><tspan x="558">Laser current limit</tspan></text>
+<text y="639"><tspan class="r" x="55">C1</tspan><tspan x="113">Electrolytic capacitor</tspan><tspan x="333">10 µF, 25 V</tspan><tspan x="558">TX audio coupling</tspan></text>
+<text y="657"><tspan class="r" x="55">J1</tspan><tspan x="113">3.5 mm TRS jack</tspan><tspan x="333">Tip / Ring / Sleeve</tspan><tspan x="558">TX audio input</tspan></text>
+<text y="675"><tspan class="r" x="55">PV1</tspan><tspan x="113">Mini solar cell panel</tspan><tspan x="333">5 V, ~50 × 50 mm</tspan><tspan x="558">Optical receiver</tspan></text>
+<text y="693"><tspan class="r" x="55">C2</tspan><tspan x="113">Electrolytic capacitor</tspan><tspan x="333">10 µF, 25 V</tspan><tspan x="558">Branch A DC block</tspan></text>
+<text y="711"><tspan class="r" x="55">C3</tspan><tspan x="113">Electrolytic capacitor</tspan><tspan x="333">10 µF, 25 V</tspan><tspan x="558">Branch B DC block</tspan></text>
+<text y="729"><tspan class="r" x="55">R3, R4</tspan><tspan x="113">Resistor pair</tspan><tspan x="333">10 kΩ, ¼ W, ±5 % (×2)</tspan><tspan x="558">2.5 V bias divider</tspan></text>
+<text y="747"><tspan class="r" x="55">J2</tspan><tspan x="113">3.5 mm TRS jack</tspan><tspan x="333">Tip / Sleeve used</tspan><tspan x="558">Speaker output</tspan></text>
+<text y="765"><tspan class="r" x="55">U1</tspan><tspan x="113">Arduino Uno R3</tspan><tspan x="333">ATmega328P, 5 V, 10-bit ADC</tspan><tspan x="558">Branch B live DAQ</tspan></text>
+
+<!-- ================= NOTES ================= -->
+<rect x="880" y="525" width="680" height="125" fill="none" stroke="#222" stroke-width="1.5"/>
+<text class="h" x="895" y="545">NOTES</text>
+<text x="895" y="565">1. Resistors ¼ W ±5 %. Capacitors are polarised electrolytics: stripe = (−) lead.</text>
+<text x="895" y="581">2. Q1 flat face toward column a: pins E-B-C for 2N2222A; reverse orientation for BC547.</text>
+<text x="895" y="597">3. TX GND and RX GND are separate nets. Do not connect the two breadboards together.</text>
+<text x="895" y="613">4. R3 / R4 hold the ADC input at 2.5 V, the mid-scale point of the 0 – 5 V range.</text>
+<text x="895" y="629">5. Laser ≤ 5 mW: never aim at eyes or reflective surfaces.</text>
+
+<!-- ================= TITLE BLOCK ================= -->
+<rect x="880" y="670" width="680" height="105" fill="none" stroke="#222" stroke-width="2"/>
+<path stroke="#222" stroke-width="1.2" d="M880 730H1560M1016 730V775M1152 730V775M1288 730V775M1424 730V775"/>
+<text x="895" y="697" style="font-size:17px;font-weight:700">FREE-SPACE OPTICAL ACOUSTIC WAVE TRANSMISSION SYSTEM</text>
+<text x="895" y="716" style="font-size:12px">Transmitter / Receiver Schematic — Breadboard Wiring Reference</text>
+<text class="m" x="948"><tspan class="s" x="948" y="744">SHEET</tspan><tspan x="948" y="763" font-weight="700" font-size="12">1 / 1</tspan></text>
+<text class="m" x="1084"><tspan class="s" x="1084" y="744">SCALE</tspan><tspan x="1084" y="763" font-weight="700" font-size="12">N.T.S.</tspan></text>
+<text class="m" x="1220"><tspan class="s" x="1220" y="744">REV</tspan><tspan x="1220" y="763" font-weight="700" font-size="12">A</tspan></text>
+<text class="m" x="1356"><tspan class="s" x="1356" y="744">DATE</tspan><tspan x="1356" y="763" font-weight="700" font-size="12">2026-11-24</tspan></text>
+<text class="m" x="1492"><tspan class="s" x="1492" y="744">DWG No.</tspan><tspan x="1492" y="763" font-weight="700" font-size="12">FSO-SCH-01</tspan></text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyMjVlOWY5Ny02YzgyLTQ2YTUtYjdlMi03YzAyOTQzYzJjYzEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOqMKsCzuLdhecY3UJKH/h4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowZTM0NjlhNC02YzVkLTQ3YjctYjFjMC1hZTAyMWZmOGI1NzJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoR1H78rRvg8CJKPbdfrXedAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg+IbMIOdhCshfHs8GljVfVuv35C9LkXiGPdHbbQpDzWCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHYpOn3AugoglByGt8Sd3ggAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIELZcKPBt1GDa8wWsRFRkAYr/mWbEtIrUPdj7U91Zq3cZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTE3Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjIyNWU5Zjk3LTZjODItNDZhNS1iN2UyLTdjMDI5NDNjMmNjMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjU2NmJjMTMxLWUxNDktNDgwNy1hNDQxLWE0ZTU3ZmFkNTEzYXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD4hswg52EKyF8ezwaWNV9W6/fkL0uReIY90dttCkPNYKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggRMtJE97NLCSvPLIosw74vRat/LFTcIeOMk34EzZWv/OiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgge4DfIQ2QbCnOjEye5K6fkJ0X5+5Gp/+RycNHP++UdMR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFepdt6zVNL2l/8hZCfuLY3SzANGeJUWLuFMUXFzFRAIZ6urolH0RqdYDKIgj8EGxlpmf1O7y30/l8TzETyu+JI=</c2pa:manifest></metadata></svg>
